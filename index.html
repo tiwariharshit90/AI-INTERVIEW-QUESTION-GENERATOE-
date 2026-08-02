@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Interview Question Generator</title>
+  <!-- linking css file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- main white card box -->
+  <div class="card">
+
+    <!-- button to switch between light mode and dark mode -->
+    <button id="modeBtn" onclick="toggleMode()">Dark Mode</button>
+
+    <h1>AI Interview Question Generator</h1>
+    <p class="subtitle">Mini Project - Internship</p>
+
+    <!-- showing current date and time -->
+    <p id="dateTime"></p>
+
+    <!-- form section where user enters details -->
+    <div class="form-section">
+
+      <label for="nameInput">Enter Your Name:</label>
+      <input type="text" id="nameInput" placeholder="Type your name here" onkeyup="checkName()">
+
+      <label for="languageSelect">Select Programming Language:</label>
+      <select id="languageSelect">
+        <option value="C">C</option>
+        <option value="C++">C++</option>
+        <option value="Java">Java</option>
+        <option value="Python">Python</option>
+        <option value="JavaScript">JavaScript</option>
+      </select>
+
+      <label for="difficultySelect">Select Difficulty:</label>
+      <select id="difficultySelect">
+        <option value="Easy">Easy</option>
+        <option value="Medium">Medium</option>
+        <option value="Hard">Hard</option>
+      </select>
+
+      <label for="countSelect">No. of Questions:</label>
+      <select id="countSelect">
+        <option value="3">3</option>
+        <option value="5" selected>5</option>
+        <option value="7">7</option>
+        <option value="10">10</option>
+      </select>
+
+      <!-- buttons for generate and reset -->
+      <div class="button-row">
+        <button id="generateBtn" onclick="generateQuestions()" disabled>Generate Questions</button>
+        <button id="resetBtn" onclick="resetForm()">Reset</button>
+      </div>
+
+    </div>
+
+    <!-- this is where the good luck message will show -->
+    <h2 id="luckMessage"></h2>
+
+    <!-- this is where questions will be shown -->
+    <div id="questionArea"></div>
+
+  </div>
+
+  <!-- footer section -->
+  <footer>
+    Made by Harshit Tiwari
+  </footer>
+
+  <!-- linking javascript file at the end -->
+  <script src="script.js"></script>
+</body>
+</html>
